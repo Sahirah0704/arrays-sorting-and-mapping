@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="demo"></h1>
+    <button onclick="acse()">click here for accending order</button>
+    <button onclick="desc()">click here for descending order</button>
+
+
+<script>
+var arr=[67,90,69,67,987,1,4]
+function acse(){
+    arr.sort(function(a,b){
+        return a-b
+    })
+    document.getElementById("demo").innerHTML = arr
+
+}
+function desc(){
+    arr.sort(function(a,b){
+        return b-a
+    })
+    document.getElementById("demo").innerHTML = arr
+
+}
+document.getElementById("demo").innerHTML = arr
+</script>
+</body>
+</html>
